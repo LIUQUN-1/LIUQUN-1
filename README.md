@@ -19,9 +19,3 @@
 - 📧 **教育邮箱**: [2024170853@mail.hfut.edu.cn](mailto:2024170853@mail.hfut.edu.cn)
 - 📧 **个人邮箱**: [1275305462@qq.com](mailto:1275305462@qq.com)
 
----
-
-### 📊 GitHub 统计 (Stats)
-
-![Liu Jun's GitHub stats](https://github-readme-stats.vercel.app/api?username=LIUQUN-1&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LIUQUN-1&layout=compact&theme=radical)
